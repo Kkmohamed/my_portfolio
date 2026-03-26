@@ -1,0 +1,15 @@
+/* Custom SVG logos for skills section - inline SVGs for reliability */
+.flutter-logo { width: 2.5rem; height: 2.5rem; }
+.android-logo { width: 2.5rem; height: 2.5rem; fill: #3DDC84; }
+.dart-logo { width: 2.5rem; height: 2.5rem; fill: #0175C2; }
+.git-logo { width: 2.5rem; height: 2.5rem; fill: #F05032; }
+.bloc-logo { font-size: 2.5rem; } /* Using fire emoji as BLoC has no standard icon */
+
+/* Flutter SVG */
+svg.flutter-logo {
+  background: linear-gradient(135deg, #0D47A1 0%, #1976D2 25%, #42A5F5 50%, #64B5F6 75%, #BBDEFB 100%);
+  border-radius: 12px;
+}
+
+/* Inline SVG definitions will be in HTML */
+
